@@ -9,7 +9,7 @@
 
 - [x] Update auto startup enabler script(current one cant replace old file unless manually deleted)
 
-- [ ] Replace svcl.exe with maw-muter.exe in MAW-Simple(svcl version is available in v7.3.0 release)
+- [x] Replace svcl.exe with maw-muter.exe in MAW-Simple(svcl version is available in v7.3.0 release)
 
 ***
 **Legend**:
